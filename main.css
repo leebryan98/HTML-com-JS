@@ -1,0 +1,59 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    max-width: 640px;
+    width: 100%;
+    margin: 80px auto;
+}
+
+h2 {
+    margin-bottom: 32px;
+}
+
+input,
+button {
+    padding: 8px;
+    margin-bottom: 8px;
+    display: block;
+    width: 640px;
+}
+
+button {
+    border: none;
+    background-color: rgb(25, 25, 160);
+    color: white;
+    font-style: italic;
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(81, 81, 238);
+}
+
+.success-message {
+    padding: 16px;
+    background-color: rgb(36, 155, 36);
+    color: white;
+    display: none;
+}
+
+.error-message {
+    padding: 8px;
+    background-color: red;
+    color: white;
+    font-size: 12px;
+    margin-bottom: 8px;
+    display: none;
+}
+
+input.error {
+    color: red;
+    outline-color: red;
+    border: 1px solid red;
+}

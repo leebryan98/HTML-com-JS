@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário HTML com JS</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tarefa EBAC - HTML com JS</h1>
+        <h2>Faça com que o campo B seja maior que o campo A</h2>
+        <form id="form-number">
+            <input id="campo-a" type="number" placeholder="Campo A" required/>
+            <p class="error-message">
+                Valor do campo A não pode ser maior que o valor do campo B
+            </p>
+            <input id="campo-b" type="number" placeholder="Campo B" required />
+            <button type="submit">Resultado</button>
+        </form>
+        <p class="success-message"></p>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
